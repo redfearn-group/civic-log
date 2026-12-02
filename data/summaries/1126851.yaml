@@ -1,0 +1,24 @@
+notice: 1126851
+sourceHash: ebff79ce076bd081
+engine: claude-cloud
+model: claude-sonnet-5-5
+summarized: 2026-12-01
+headline: Spanish Fork hearing to rezone 1617 North 300 West from R-R to I-1
+summary: The Spanish Fork City Council holds a public hearing on 08 DEC 2026 at 6:00 PM on a zone map amendment for the Builders Firstsource property at 1617 North 300 West. The proposal changes the zoning from R-R to I-1. Residents can attend and comment.
+items:
+  - title: Builders Firstsource zone map amendment
+    what: Public hearing on rezoning the property at 1617 North 300 West from R-R to I-1.
+    tags: [land-use]
+    watch: []
+    hearing: true
+    applicant: false
+    result: null
+tags: [land-use]
+watch: []
+score: 4
+hearing: { date: 2026-12-08, time: "18:00" }
+attend: true
+attendWhy: Public hearing on a zone change at 1617 North 300 West from R-R to I-1.
+basis: agenda
+sources:
+  - { label: PMN notice, url: "https://www.utah.gov/pmn/sitemap/notice/1126851.html" }
