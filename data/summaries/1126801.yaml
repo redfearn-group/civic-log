@@ -1,0 +1,24 @@
+notice: 1126801
+sourceHash: b7adf955e967354a
+engine: claude-cloud
+model: claude-sonnet-5-5
+summarized: 2026-12-01
+headline: Spanish Fork hearing on a new $1.95 a month Transportation Utility Fee
+summary: The Spanish Fork City Council holds a public hearing on 08 DEC 2026 at 6:00 PM on a proposed Transportation Utility Fee to maintain roads, sidewalks, trails and traffic signals. The initial residential fee would be $1.95 per month, with nonresidential fees based on estimated traffic generation, starting 01 JAN 2027 if adopted. Residents can attend and comment.
+items:
+  - title: Transportation Utility Fee hearing
+    what: Public hearing on a new fee for road, sidewalk, trail and signal maintenance, proposed at $1.95 per month for homes, starting 01 JAN 2027.
+    tags: [taxes, roads, home]
+    watch: []
+    hearing: true
+    applicant: false
+    result: null
+tags: [taxes, roads, home]
+watch: []
+score: 4
+hearing: { date: 2026-12-08, time: "18:00" }
+attend: true
+attendWhy: Public hearing on a new Transportation Utility Fee for every household.
+basis: agenda
+sources:
+  - { label: PMN notice, url: "https://www.utah.gov/pmn/sitemap/notice/1126801.html" }
