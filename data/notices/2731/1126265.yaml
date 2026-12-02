@@ -15,7 +15,7 @@ start:
   time: '14:00'
 location: 51 S UNIVERSITY AVE, STE 319 PROVO, UT 84601
 posted: '2026-11-25'
-edited: '2026-11-30'
+edited: '2026-12-01'
 url: https://www.utah.gov/pmn/sitemap/notice/1126265.html
 video: null
 attachments:
@@ -24,11 +24,11 @@ attachments:
     category: Public Information Handout
     added: '2026-11-25'
     url: https://www.utah.gov/pmn/files/1523223.pdf
-  - id: 1524529
+  - id: 1524775
     name: 12.02.2026 Commission Meeting Agenda.pdf
     category: Public Information Handout
-    added: '2026-11-30'
-    url: https://www.utah.gov/pmn/files/1524529.pdf
+    added: '2026-12-01'
+    url: https://www.utah.gov/pmn/files/1524775.pdf
 agenda: >-
   NOTICE OF PUBLIC HEARING
 
@@ -155,7 +155,7 @@ agenda: >-
   -Richard Nielson, Public Works
 
   3. APPROVE A RESOLUTION AUTHORIZING THE EXECUTION OF AN INTERLOCAL COOPERATION AGREEMENT WITH
-  SANTAQUIN CITY FOR SAFETY IMPROVEMENTS AND REPAIRS ON 200 WEST AND 400 EAST
+  SARATOGA SPRINGS CITY FOR THE MARKET STREET EXTENSION TO MOUNTAIN VIEW CORRIDOR
 
   -Brittany Thorley, Public Works
 
@@ -284,6 +284,6 @@ agenda: >-
   aids and services) during this meeting should notify the Utah County Clerk's Office at
   801-851-8113. Handicap parking is available as well as a level entrance to the building.
   Interpretation services are available with prior notice for the hearing disabled.
-hash: be086361f33198a6
+hash: 81b212d540c47dde
 firstSeen: '2026-11-25'
-lastChanged: '2026-11-30'
+lastChanged: '2026-12-02'
