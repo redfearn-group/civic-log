@@ -1,10 +1,10 @@
 notice: 1126265
-sourceHash: be086361f33198a6
+sourceHash: 81b212d540c47dde
 engine: claude-cloud
 model: claude-sonnet-5-5
-summarized: 2026-12-01
-headline: Utah County adopts 2027 budget, executive pay hearing, General Plan and AI agreement
-summary: The Utah County Commission meets 02 DEC 2026 at 2:00 PM in Provo. It holds a public hearing on a budget with pay increases for county executive officers, then votes on the 2027 budget, a General Plan amendment, rail transfer facilities in the Mining and Grazing zone, and a business associate agreement with OpenAI. Residents can comment at the hearing and during public comments.
+summarized: 2026-12-02
+headline: Utah County holds executive pay hearing, votes on 2027 budget and an OpenAI agreement
+summary: The Utah County Commission meets 02 DEC 2026 at 2:00 PM in Provo. It holds a public hearing on a budget that includes pay increases for county executive officers, then votes on the 2027 budget, a General Plan amendment, rail transfer facilities in the Mining and Grazing zone, and a business associate agreement with OpenAI. Residents can comment at the hearing and during public comments, or watch live on the Utah County Government YouTube channel.
 items:
   - title: Budget with executive pay increases
     what: Public hearing on adopting a final or amended budget that includes a compensation increase for county executive officers and department heads.
@@ -35,14 +35,14 @@ items:
     applicant: false
     result: null
   - title: Rail transfer facility in M&G-1 zone
-    what: Ordinance amending county code to add a rail transfer facility as a permitted use in the Mining and Grazing (M&G-1) zone.
+    what: Ordinance amending county code chapters to add a rail transfer facility as a permitted use in the Mining and Grazing (M&G-1) zone.
     tags: [land-use]
     watch: []
     hearing: false
     applicant: false
     result: null
   - title: Business associate agreement with OpenAI
-    what: Agreement with OpenAI presented by Information Systems. The agenda gives no further detail.
+    what: Business associate agreement with OpenAI presented by Information Systems. The agenda gives no further detail.
     tags: [technology]
     watch: [city-technology]
     hearing: false
@@ -56,7 +56,7 @@ items:
     applicant: false
     result: null
   - title: Road and trail agreements
-    what: Interlocal agreements and amendments with Lehi, Santaquin and Provo for the 2300 West widening, 200 West and 400 East safety work, and the State Street Trail.
+    what: Agreements with Lehi (2300 West widening, plus a third amendment), Saratoga Springs (Market Street extension) and Provo (State Street Trail).
     tags: [roads]
     watch: []
     hearing: false
@@ -83,6 +83,13 @@ items:
     hearing: false
     applicant: false
     result: null
+  - title: Lobbyist agreement for legislative session
+    what: Consent item approving an agreement with Lincoln Hill for a governmental affairs specialist to represent county interests during the Utah legislative session.
+    tags: []
+    watch: []
+    hearing: false
+    applicant: false
+    result: null
 tags: [taxes, land-use, roads, technology]
 watch: [city-technology]
 score: 5
@@ -93,4 +100,4 @@ basis: agenda+attachments
 sources:
   - { label: PMN notice, url: "https://www.utah.gov/pmn/sitemap/notice/1126265.html" }
   - { label: notice.pdf, url: "https://www.utah.gov/pmn/files/1523223.pdf" }
-  - { label: 12.02.2026 Commission Meeting Agenda.pdf, url: "https://www.utah.gov/pmn/files/1524529.pdf" }
+  - { label: 12.02.2026 Commission Meeting Agenda.pdf, url: "https://www.utah.gov/pmn/files/1524775.pdf" }
