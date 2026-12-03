@@ -14,10 +14,15 @@ start:
   time: '18:00'
 location: 80 s Main Street Spanish Fork , UT 84660
 posted: '2026-12-02'
-edited: '2026-12-02'
+edited: '2026-12-03'
 url: https://www.utah.gov/pmn/sitemap/notice/1127723.html
-video: null
+video: https://www.youtube.com/watch?v=EA12sfqIdrk
 attachments:
+  - id: 1526425
+    name: pc.12-2-2026.mp3
+    category: Audio Recording
+    added: '2026-12-03'
+    url: https://www.utah.gov/pmn/files/1526425.mp3
   - id: 1526049
     name: agenda.pc.12-2-2026.pdf
     category: Public Information Handout
@@ -112,6 +117,6 @@ agenda: >-
 
 
   5. ADJOURN
-hash: 7fa5765ae92b7652
+hash: c703ee453b50226c
 firstSeen: '2026-12-03'
 lastChanged: '2026-12-03'
