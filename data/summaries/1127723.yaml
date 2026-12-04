@@ -1,0 +1,47 @@
+notice: 1127723
+sourceHash: c703ee453b50226c
+engine: claude-cloud
+model: claude-sonnet-5-5
+summarized: 2026-12-03
+headline: Planning Commission hearings on Jex rezone, Hollow Acres code change and Larson Park
+summary: On 02 DEC 2026 the Spanish Fork Planning Commission held public hearings on the Jex Property rezone, a Title 15 change lowering the Master Planned Development minimum from five to four acres, and the Larson Park rezone and 223-unit plat. Attached draft minutes show the commission recommended denial of every South Valley Village application on 04 NOV 2026. The meeting has already happened.
+items:
+  - title: Jex Property zone change
+    what: Rezone a portion of 6.5 acres at about 750 South 2000 East from R-1-8 to C-2. Staff has no concerns and recommends approval.
+    tags: [land-use]
+    watch: []
+    hearing: true
+    applicant: false
+    result: null
+  - title: Hollow Acres text amendment
+    what: Lower the Master Planned Development minimum from five to four acres in several R-1 zones. Staff has no concerns with the change.
+    tags: [land-use]
+    watch: [title-15]
+    hearing: true
+    applicant: false
+    result: null
+  - title: Larson Park zone change and preliminary plat
+    what: "55.2 acres at 1700 West 1900 South: rezone to C-2, R-3 and R-1-15 with the MPD Overlay, 223 homes and one 3-acre commercial lot. Staff recommends approval."
+    tags: [land-use]
+    watch: [developments]
+    hearing: true
+    applicant: false
+    result: null
+  - title: "Minutes, 04 NOV 2026: South Valley Village"
+    what: Draft minutes show denial recommended for the annexation, zone change and both preliminary plats (896 units on about 86 acres).
+    tags: [land-use]
+    watch: []
+    hearing: false
+    applicant: false
+    result: "Denial recommended on all four items, 4-1 each (draft minutes, not yet adopted)"
+    resultFrom: minutes
+tags: [land-use]
+watch: [title-15, developments]
+score: 5
+hearing: { date: 2026-12-02, time: "18:00" }
+attend: false
+attendWhy: null
+basis: agenda+attachments
+sources:
+  - { label: PMN notice, url: "https://www.utah.gov/pmn/sitemap/notice/1127723.html" }
+  - { label: agenda.pc.12-2-2026.pdf, url: "https://www.utah.gov/pmn/files/1526049.pdf" }

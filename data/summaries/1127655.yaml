@@ -1,0 +1,24 @@
+notice: 1127655
+sourceHash: 725261b3b29f498a
+engine: claude-cloud
+model: claude-sonnet-5-5
+summarized: 2026-12-03
+headline: Hearing on rezoning part of 750 South 2000 East from R-1-8 to C-2 commercial
+summary: The Spanish Fork Planning Commission held a public hearing on 02 DEC 2026 at 6:00 PM on rezoning a portion of a property at about 750 South 2000 East from R-1-8 Residential to C-2 General Commercial. The meeting has already happened.
+items:
+  - title: Jex Property rezone
+    what: Rezone a portion of property at about 750 South 2000 East from R-1-8 Residential to C-2 General Commercial.
+    tags: [land-use]
+    watch: []
+    hearing: true
+    applicant: false
+    result: null
+tags: [land-use]
+watch: []
+score: 4
+hearing: { date: 2026-12-02, time: "18:00" }
+attend: false
+attendWhy: null
+basis: agenda
+sources:
+  - { label: PMN notice, url: "https://www.utah.gov/pmn/sitemap/notice/1127655.html" }
