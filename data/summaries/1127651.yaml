@@ -1,0 +1,24 @@
+notice: 1127651
+sourceHash: 984b9a23528c4cc0
+engine: claude-cloud
+model: claude-sonnet-5-5
+summarized: 2026-12-03
+headline: Hearing on cutting the Master Planned Development minimum size from 5 to 4 acres
+summary: The Spanish Fork Planning Commission held a public hearing on 02 DEC 2026 at 6:00 PM on a Title 15 text amendment. Section 15.3.20.080 (B)(2)(a) would lower the minimum contiguous acreage for Master Planned Developments from five acres to four. The meeting has already happened.
+items:
+  - title: Hollow Acres Title 15 text amendment
+    what: Amends city code section 15.3.20.080 (B)(2)(a) to lower the minimum Master Planned Development size from five acres to four.
+    tags: [land-use]
+    watch: [title-15]
+    hearing: true
+    applicant: false
+    result: null
+tags: [land-use]
+watch: [title-15]
+score: 5
+hearing: { date: 2026-12-02, time: "18:00" }
+attend: false
+attendWhy: null
+basis: agenda
+sources:
+  - { label: PMN notice, url: "https://www.utah.gov/pmn/sitemap/notice/1127651.html" }

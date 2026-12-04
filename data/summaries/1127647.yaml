@@ -1,0 +1,24 @@
+notice: 1127647
+sourceHash: a95d86dd9614701a
+engine: claude-cloud
+model: claude-sonnet-5-5
+summarized: 2026-12-03
+headline: Larson Park rezone and 223-home preliminary plat at 1700 West 1900 South
+summary: The Spanish Fork Planning Commission held a public hearing on 02 DEC 2026 at 6:00 PM on a request to rezone property at about 1700 West 1900 South from R-R to C-2, R-3 and R-1-15 with the Master Planned Development Overlay. The request includes a preliminary plat of 141 residential lots, 82 townhomes and one commercial lot. The meeting has already happened, and the City Council is expected to take it up later.
+items:
+  - title: Larson Park zone change and preliminary plat
+    what: Rezone from R-R to C-2, R-3 and R-1-15 with the Master Planned Development Overlay, plus a plat of 141 lots, 82 townhomes and one commercial lot.
+    tags: [land-use]
+    watch: [developments]
+    hearing: true
+    applicant: false
+    result: null
+tags: [land-use]
+watch: [developments]
+score: 5
+hearing: { date: 2026-12-02, time: "18:00" }
+attend: false
+attendWhy: null
+basis: agenda
+sources:
+  - { label: PMN notice, url: "https://www.utah.gov/pmn/sitemap/notice/1127647.html" }
