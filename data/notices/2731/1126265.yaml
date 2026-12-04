@@ -15,10 +15,15 @@ start:
   time: '14:00'
 location: 51 S UNIVERSITY AVE, STE 319 PROVO, UT 84601
 posted: '2026-11-25'
-edited: '2026-12-01'
+edited: '2026-12-04'
 url: https://www.utah.gov/pmn/sitemap/notice/1126265.html
 video: null
 attachments:
+  - id: 1527449
+    name: 12.02.2026.mp3
+    category: Audio Recording
+    added: '2026-12-04'
+    url: https://www.utah.gov/pmn/files/1527449.mp3
   - id: 1523223
     name: notice.pdf
     category: Public Information Handout
@@ -284,6 +289,6 @@ agenda: >-
   aids and services) during this meeting should notify the Utah County Clerk's Office at
   801-851-8113. Handicap parking is available as well as a level entrance to the building.
   Interpretation services are available with prior notice for the hearing disabled.
-hash: 81b212d540c47dde
+hash: 613d8f9cdbbc0f9f
 firstSeen: '2026-11-25'
-lastChanged: '2026-12-02'
+lastChanged: '2026-12-04'
