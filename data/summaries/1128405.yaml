@@ -1,0 +1,94 @@
+notice: 1128405
+sourceHash: 2fedb0fd66992e66
+engine: claude-cloud
+model: claude-sonnet-5-5
+summarized: 2026-12-04
+headline: "Spanish Fork Council 08 DEC 2026: five hearings, incl. Title 15 change and Larson Park"
+summary: The Spanish Fork City Council meets on 08 DEC 2026 at 6:00 p.m. in Library Hall, after a 4:30 p.m. work session. Five public hearings cover a new transportation utility fee with a Title 13 change, three zoning map changes (one with Larson Park's preliminary plat) and a Title 15 amendment. Residents can speak at the hearings.
+items:
+  - title: Greater Skypark PID preliminary report
+    what: Work session preliminary report on a proposed Greater Skypark public infrastructure district.
+    tags: [taxes, land-use]
+    watch: []
+    hearing: false
+    applicant: false
+    result: null
+  - title: Fairgrounds policies and fees
+    what: Work session on policies and fees for the fairgrounds.
+    tags: [home, taxes]
+    watch: []
+    hearing: false
+    applicant: false
+    result: null
+  - title: Transportation utility fee and Title 13
+    what: Public hearing on an ordinance creating a transportation utility fee and amending Title 13.
+    tags: [taxes, roads, home]
+    watch: []
+    hearing: true
+    applicant: false
+    result: null
+  - title: Builders FirstSource zoning map change
+    what: Public hearing on an ordinance amending the zoning map for Builders FirstSource.
+    tags: [land-use]
+    watch: []
+    hearing: true
+    applicant: false
+    result: null
+  - title: Larson Park rezone and preliminary plat
+    what: Public hearing on a zoning map change and preliminary plat approval for Larson Park.
+    tags: [land-use]
+    watch: [developments]
+    hearing: true
+    applicant: false
+    result: null
+  - title: Jex zone change
+    what: Public hearing on an ordinance for the Jex zone change.
+    tags: [land-use]
+    watch: []
+    hearing: true
+    applicant: false
+    result: null
+  - title: Hollow Acres Title 15 amendment
+    what: Public hearing on an ordinance amending Title 15 (land use code) for Hollow Acres.
+    tags: [land-use]
+    watch: [title-15]
+    hearing: true
+    applicant: false
+    result: null
+  - title: Consent items on power, wildfire and substation
+    what: BizSolar interconnection agreement, 2027 Cooperative Wildfire System commitment, Verk substation pier change order, and a city manager contract amendment.
+    tags: [taxes, home]
+    watch: []
+    hearing: false
+    applicant: false
+    result: null
+  - title: Public Works building contract addendum
+    what: AIA contract addendum for phase 1 site power and demolition of the Public Works building.
+    tags: [taxes]
+    watch: []
+    hearing: false
+    applicant: false
+    result: null
+  - title: Thurber School preservation resolution
+    what: Resolution supporting preservation of the Thurber School.
+    tags: [home]
+    watch: []
+    hearing: false
+    applicant: false
+    result: null
+  - title: Audited financial statements
+    what: Presentation of the city's audited financial statements.
+    tags: [taxes]
+    watch: []
+    hearing: false
+    applicant: false
+    result: null
+tags: [taxes, land-use, roads, home]
+watch: [developments, title-15]
+score: 5
+hearing: { date: 2026-12-08, time: "18:00" }
+attend: true
+attendWhy: Public hearings on a Title 15 amendment (Hollow Acres) and the Larson Park rezone and plat, plus a new transportation utility fee.
+basis: agenda text only
+sources:
+  - { label: PMN notice, url: https://www.utah.gov/pmn/sitemap/notice/1128405.html }

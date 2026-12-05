@@ -1,0 +1,25 @@
+notice: 1128599
+sourceHash: 08a0bbe295951931
+engine: claude-cloud
+model: claude-sonnet-5-5
+summarized: 2026-12-04
+headline: Utah County seeks applicants for two Goshen Valley Local District board vacancies
+summary: Utah County announced two vacancies on the Goshen Valley Local District Board of Trustees. Seats are for landowners in the district, or agents or officers of landowners. Letters of interest are due by 5:00 p.m. on 15 JAN 2027, and the County Commission will appoint by resolution.
+items:
+  - title: Goshen Valley district board vacancies
+    what: Two trustee seats are open. Interested landowners send a letter with qualifications to the County Commission by 15 JAN 2027.
+    tags: []
+    watch: []
+    hearing: false
+    applicant: false
+    result: null
+tags: []
+watch: []
+score: 2
+hearing: null
+attend: false
+attendWhy: null
+basis: agenda+attachments
+sources:
+  - { label: PMN notice, url: https://www.utah.gov/pmn/sitemap/notice/1128599.html }
+  - { label: NOTICE 2026-903.pdf, url: https://www.utah.gov/pmn/files/1527719.pdf }

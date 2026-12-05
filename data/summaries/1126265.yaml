@@ -1,75 +1,68 @@
 notice: 1126265
-sourceHash: 81b212d540c47dde
+sourceHash: 613d8f9cdbbc0f9f
 engine: claude-cloud
 model: claude-sonnet-5-5
-summarized: 2026-12-02
-headline: Utah County holds executive pay hearing, votes on 2027 budget and an OpenAI agreement
-summary: The Utah County Commission meets 02 DEC 2026 at 2:00 PM in Provo. It holds a public hearing on a budget that includes pay increases for county executive officers, then votes on the 2027 budget, a General Plan amendment, rail transfer facilities in the Mining and Grazing zone, and a business associate agreement with OpenAI. Residents can comment at the hearing and during public comments, or watch live on the Utah County Government YouTube channel.
+summarized: 2026-12-04
+headline: Utah County adopts 2027 budget, OpenAI agreement and general plan changes on 02 DEC 2026
+summary: The Utah County Commission met on 02 DEC 2026 at 2:00 p.m. in Provo. The agenda had a work session on the general plan and transportation master plan, a hearing on pay raises for county executive officers, adoption of the 2027 budget, a general plan amendment, a rail transfer facility use in the Mining and Grazing zone, and a business associate agreement with OpenAI. No minutes were attached, so outcomes are not known here.
 items:
-  - title: Budget with executive pay increases
-    what: Public hearing on adopting a final or amended budget that includes a compensation increase for county executive officers and department heads.
-    tags: [taxes]
-    watch: []
-    hearing: true
-    applicant: false
-    result: null
-  - title: 2027 county budget
-    what: Resolution adopting the 2027 budget for the general fund and other budgetary funds of Utah County.
-    tags: [taxes]
-    watch: []
-    hearing: false
-    applicant: false
-    result: null
-  - title: "Work session: General Plan and transportation plan"
+  - title: General plan and transportation plan work session
     what: Work session on the updated county General Plan and the Transportation Master Plan.
     tags: [land-use, roads]
     watch: []
     hearing: false
     applicant: false
     result: null
-  - title: General Plan amendment
-    what: Ordinance to amend the Utah County General Plan. The agenda gives no further detail.
+  - title: Hearing on executive officer pay raises
+    what: Public hearing on adopting a budget that includes a pay increase or possible increase for county executive officers and department heads.
+    tags: [taxes]
+    watch: []
+    hearing: true
+    applicant: false
+    result: null
+  - title: 2027 county budget adoption
+    what: Resolution adopting the 2027 budget for the general fund and other county funds.
+    tags: [taxes]
+    watch: []
+    hearing: false
+    applicant: false
+    result: null
+  - title: General Plan amendment ordinance
+    what: Ordinance to amend the Utah County General Plan. The agenda gives no detail on what changes.
     tags: [land-use]
     watch: []
     hearing: false
     applicant: false
     result: null
   - title: Rail transfer facility in M&G-1 zone
-    what: Ordinance amending county code chapters to add a rail transfer facility as a permitted use in the Mining and Grazing (M&G-1) zone.
+    what: Ordinance amending county land use chapters to allow a rail transfer facility as a permitted use in the Mining and Grazing (M&G-1) zone.
     tags: [land-use]
     watch: []
     hearing: false
     applicant: false
     result: null
   - title: Business associate agreement with OpenAI
-    what: Business associate agreement with OpenAI presented by Information Systems. The agenda gives no further detail.
+    what: Agreement between the county and OpenAI, presented by Information Systems. The agenda gives no detail on its scope.
     tags: [technology]
     watch: [city-technology]
     hearing: false
     applicant: false
     result: null
-  - title: Email retention schedules
-    what: Resolution adopting retention schedules for email communications used by county government.
-    tags: [technology]
-    watch: []
-    hearing: false
-    applicant: false
-    result: null
   - title: Road and trail agreements
-    what: Agreements with Lehi (2300 West widening, plus a third amendment), Saratoga Springs (Market Street extension) and Provo (State Street Trail).
+    what: Agreements with Lehi (2300 West widening, two items), Saratoga Springs (Market Street extension) and Provo (State Street Trail).
     tags: [roads]
     watch: []
     hearing: false
     applicant: false
     result: null
-  - title: Solid waste contract increase
-    what: Annual increase allowed under the county's solid waste disposal agreement with WM of Utah.
+  - title: Solid waste contract annual increase
+    what: Annual price increase allowed under the county's agreement with WM of Utah for solid waste disposal.
     tags: [taxes]
     watch: []
     hearing: false
     applicant: false
     result: null
-  - title: Thistle gun range change order
+  - title: Thistle gun range redesign
     what: Change order with ALT Architecture to redesign the Thistle gun range facility without a second story.
     tags: []
     watch: []
@@ -77,27 +70,20 @@ items:
     applicant: false
     result: null
   - title: Reduction in force
-    what: Approval of a reduction in force under HR policy 3-3000, effective 18 DEC 2026.
+    what: Approve a reduction in force under HR policy 3-3000, effective 18 DEC 2026. The agenda gives no detail.
     tags: []
     watch: []
     hearing: false
     applicant: false
     result: null
-  - title: Lobbyist agreement for legislative session
-    what: Consent item approving an agreement with Lincoln Hill for a governmental affairs specialist to represent county interests during the Utah legislative session.
-    tags: []
-    watch: []
-    hearing: false
-    applicant: false
-    result: null
-tags: [taxes, land-use, roads, technology]
+tags: [land-use, roads, taxes, technology]
 watch: [city-technology]
 score: 5
 hearing: { date: 2026-12-02, time: "14:00" }
-attend: true
-attendWhy: Public hearing on county budget pay increases, plus an OpenAI agreement and the 2027 budget vote.
+attend: false
+attendWhy: null
 basis: agenda+attachments
 sources:
-  - { label: PMN notice, url: "https://www.utah.gov/pmn/sitemap/notice/1126265.html" }
-  - { label: notice.pdf, url: "https://www.utah.gov/pmn/files/1523223.pdf" }
-  - { label: 12.02.2026 Commission Meeting Agenda.pdf, url: "https://www.utah.gov/pmn/files/1524775.pdf" }
+  - { label: PMN notice, url: https://www.utah.gov/pmn/sitemap/notice/1126265.html }
+  - { label: notice.pdf, url: https://www.utah.gov/pmn/files/1523223.pdf }
+  - { label: 12.02.2026 Commission Meeting Agenda.pdf, url: https://www.utah.gov/pmn/files/1524775.pdf }
