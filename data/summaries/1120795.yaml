@@ -1,10 +1,10 @@
 notice: 1120795
-sourceHash: c7af5b0ca32c9c1a
+sourceHash: cd1675c29fba7997
 engine: claude-cloud
 model: claude-sonnet-5-5
-summarized: 2026-11-24
+summarized: 2026-12-04
 headline: Utah County 2027 budget hearing and $30M sales tax bond sale on 18 NOV 2026 agenda
-summary: The Utah County Commission met on 18 NOV 2026 at 2:00 p.m. in Provo with a public hearing on the 2027 county budget, then a long regular agenda. It included a $30,000,000 sales tax revenue bond sale, a 2027-2029 capital plan, and a new county ordinance on large power transmission lines. No minutes or recording of results were attached, so outcomes are not known here.
+summary: The Utah County Commission met on 18 NOV 2026 at 2:00 p.m. in Provo. The adopted minutes show the 2027 budget hearing drew no comments, and phase 4 of the compensation review passed 3-0 with changes. The scanned minutes were only partly readable here (first 12 of 32 pages), so results for the bond sale, capital plan and transmission line ordinance are not recorded in this summary.
 items:
   - title: 2027 county budget hearing
     what: Public hearing on the 2027 budget for the general fund and other funds, after which the Commission may adjust and adopt the budget by resolution.
@@ -12,7 +12,8 @@ items:
     watch: []
     hearing: true
     applicant: false
-    result: null
+    result: "Hearing opened and closed 3-0, no public comments"
+    resultFrom: minutes
   - title: $30M sales tax revenue bonds, Series 2026
     what: Resolution authorizing a preliminary official statement and notice of bond sale for $30,000,000 in sales tax revenue bonds.
     tags: [taxes]
@@ -40,21 +41,24 @@ items:
     watch: []
     hearing: false
     applicant: false
-    result: null
+    result: "Approved on consent, except the Saratoga Springs Market Street agreement, continued to 02 DEC 2026"
+    resultFrom: minutes
   - title: Delta Gateway access road repair change order
     what: Change order with Stapp Construction to repair the Delta Gateway access road along the Lower Provo River Parkway.
     tags: [roads]
     watch: []
     hearing: false
     applicant: false
-    result: null
+    result: "Approved on consent"
+    resultFrom: minutes
   - title: Compensation review phase 4
     what: Implement phase 4 of the 2026 limited compensation review from pay period 23 and amend the budget to match.
     tags: [taxes]
     watch: []
     hearing: false
     applicant: false
-    result: null
+    result: "Approved 3-0 with modifications, moved to pay period 24"
+    resultFrom: minutes
   - title: Excess lease revenue transfer
     what: Transfer excess lease revenues from the Freedom Commons and Taylor buildings to the capital improvement plan fund.
     tags: [taxes]
@@ -82,14 +86,16 @@ items:
     watch: []
     hearing: false
     applicant: false
-    result: null
+    result: "Approved on consent"
+    resultFrom: minutes
   - title: Property tax adjustments
     what: Resolution adjusting taxes per a correction letter and board of equalization letter, and approval of property tax actions in recommendation letter 2026-13.
     tags: [taxes]
     watch: []
     hearing: false
     applicant: false
-    result: null
+    result: "Adjustments approved on consent (Resolution 2026-867)"
+    resultFrom: minutes
 tags: [taxes, land-use, roads, technology]
 watch: []
 score: 4
@@ -99,5 +105,6 @@ attendWhy: null
 basis: agenda+attachments (scan read as images)
 sources:
   - { label: PMN notice, url: https://www.utah.gov/pmn/sitemap/notice/1120795.html }
+  - { label: 11.18.2026 Approved Meeting Minutes.pdf, url: https://www.utah.gov/pmn/files/1527447.pdf }
   - { label: Notice 2026-846.pdf, url: https://www.utah.gov/pmn/files/1511365.pdf }
   - { label: 11.18.2026 FINAL Commission Meeting Agenda.pdf, url: https://www.utah.gov/pmn/files/1517719.pdf }
