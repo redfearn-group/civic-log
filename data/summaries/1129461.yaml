@@ -1,0 +1,32 @@
+notice: 1129461
+sourceHash: a432566be2a81304
+engine: claude-cloud
+model: claude-sonnet-5-5
+summarized: 2026-12-08
+headline: "Spanish Fork DRC reviews two industrial plats on 09 DEC 2026"
+summary: "The Spanish Fork Development Review Committee meets 09 DEC 2026 at 10:00 am in Library Hall to review a preliminary plat for two industrial lots and a final plat for one industrial lot. This is a staff-level review with no public hearing listed."
+items:
+  - title: "Hales Subdivision Preliminary Plat"
+    what: "Preliminary plat for two industrial lots at 2040 West 3800 North."
+    tags: [land-use]
+    watch: []
+    hearing: false
+    applicant: false
+    result: null
+  - title: "Swenson Industrial Final Plat"
+    what: "Final plat for one industrial lot at 1730 West SR-77."
+    tags: [land-use]
+    watch: []
+    hearing: false
+    applicant: false
+    result: null
+tags: [land-use]
+watch: []
+score: 4
+hearing: null
+attend: false
+attendWhy: null
+basis: agenda+attachments
+sources:
+  - { label: PMN notice, url: "https://www.utah.gov/pmn/sitemap/notice/1129461.html" }
+  - { label: "Development Review Committee - Dec 09 2026 - Agenda.pdf", url: "https://www.utah.gov/pmn/files/1529217.pdf" }

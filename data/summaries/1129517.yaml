@@ -1,0 +1,88 @@
+notice: 1129517
+sourceHash: 62644550d381e0d9
+engine: claude-cloud
+model: claude-sonnet-5-5
+summarized: 2026-12-08
+headline: "Utah County to adopt data center ordinance with overlay zone and a 6% energy excise tax"
+summary: "On 09 DEC 2026 at 2:00 pm the Utah County Commission is set to adopt an ordinance on data centers, including definitions and a Data Center Overlay Zone, and a new county energy excise tax of 6% of the delivered value of energy. It also takes up adopting CIS security controls for county information systems, the county Transportation Master Plan, and a budget-amendment hearing date proposed for 16 DEC 2026. Residents can comment in person in Room 1400 in Provo (2 minutes each) or watch on YouTube."
+items:
+  - title: "Data center ordinance and overlay zone"
+    what: "Adopt an ordinance amending Land Use Ordinance chapters 2, 8, 10 and 12 and County Code chapter 7 on data centers, with definitions and a Data Center Overlay Zone."
+    tags: [land-use, technology]
+    watch: [data-centers, county-data-center-ordinance]
+    hearing: false
+    applicant: false
+    result: null
+  - title: "County energy excise tax"
+    what: "Adopt a new County Code section 3.18 imposing a county energy excise tax of 6% of the delivered value of energy, as authorized by Utah Code 59-37."
+    tags: [taxes]
+    watch: []
+    hearing: false
+    applicant: false
+    result: null
+  - title: "CIS security controls resolution"
+    what: "Adopt CIS Critical Security Controls version 8 as the security and privacy controls for county information systems and organizations."
+    tags: [technology]
+    watch: [city-technology]
+    hearing: false
+    applicant: false
+    result: null
+  - title: "County Transportation Master Plan"
+    what: "Resolution approving the Utah County Transportation Master Plan."
+    tags: [roads]
+    watch: []
+    hearing: false
+    applicant: false
+    result: null
+  - title: "Set budget amendment hearing date"
+    what: "Consent item to set a public hearing on amending the 2026 county budgets, suggested for 16 DEC 2026 at 2:00 pm in Room 1400."
+    tags: [taxes]
+    watch: []
+    hearing: false
+    applicant: false
+    result: null
+  - title: "Road and trail agreements"
+    what: "Amendments with Lehi (2300 West widening) and Provo (River Trail), a Woodland Hills Drive land purchase, and Utah Lake Shoreline Trail inspections."
+    tags: [roads]
+    watch: []
+    hearing: false
+    applicant: false
+    result: null
+  - title: "Utah Valley Convention Center management"
+    what: "Agreement with Oak View Group to manage the Utah Valley Convention Center."
+    tags: [taxes]
+    watch: []
+    hearing: false
+    applicant: false
+    result: null
+  - title: "Legislative lobbyist agreement"
+    what: "Agreement with Utah Public Solutions, LLC for a governmental affairs specialist to represent county interests to the Utah Legislature."
+    tags: []
+    watch: []
+    hearing: false
+    applicant: false
+    result: null
+  - title: "Winter warming center agreement"
+    what: "Agreement with Wasatch Behavioral Health to operate the warming center for the 2026-2027 winter season."
+    tags: [home]
+    watch: []
+    hearing: false
+    applicant: false
+    result: null
+  - title: "Tourism tax agreement, Utah City"
+    what: "Interlocal agreement with the Utah City West Public Infrastructure District on tourism tax revenue for the Utah City Performing Arts and Cultural Center."
+    tags: [taxes]
+    watch: []
+    hearing: false
+    applicant: false
+    result: null
+tags: [land-use, technology, taxes, roads, home]
+watch: [data-centers, county-data-center-ordinance, city-technology]
+score: 5
+hearing: null
+attend: true
+attendWhy: "Commission votes to adopt the county data center ordinance with overlay zone, plus a new 6% energy excise tax."
+basis: agenda+attachments
+sources:
+  - { label: PMN notice, url: "https://www.utah.gov/pmn/sitemap/notice/1129517.html" }
+  - { label: "12.09.2026 Commission Meeting Agenda.pdf", url: "https://www.utah.gov/pmn/files/1529333.pdf" }
