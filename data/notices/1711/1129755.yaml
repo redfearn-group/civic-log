@@ -1,0 +1,44 @@
+id: 1129755
+body: 1711
+bodyLabel: Utah County Planning Commission
+title: Planning Commission Meeting December 15th 2026 Cancelled
+kind: meeting
+types:
+  - Notice
+  - Meeting
+tags: []
+start:
+  date: '2026-12-15'
+  time: '17:30'
+location: 100 E Center; suite 1400 Provo, UT 84606
+posted: '2026-12-09'
+edited: '2026-12-09'
+url: https://www.utah.gov/pmn/sitemap/notice/1129755.html
+video: null
+attachments:
+  - id: 1529987
+    name: Agenda 2026 December 15 CANCELED.pdf
+    category: Other
+    added: '2026-12-09'
+    url: https://www.utah.gov/pmn/files/1529987.pdf
+agenda: |-
+  UTAH COUNTY PLANNING COMMISSION
+  51 S UNIVERSITY AVE #117
+  PROVO, UT
+
+  THE REGULARLY SCHEDULED MEETING OF THE UTAH COUNTY
+  PLANNING COMMISSION SCHEDULED FOR
+
+  December 15, 2026
+
+  HAS BEEN CANCELED
+
+  THE NEXT REGULARLY SCHEDULED MEETING OF THE
+  PLANNING COMMISSION IS
+  January 19, 2027
+
+  FOR MORE INFORMATION VISIT
+  https://codev.utahcounty.gov/
+hash: c48da83adae63707
+firstSeen: '2026-12-09'
+lastChanged: '2026-12-09'
