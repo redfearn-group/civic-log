@@ -20,10 +20,55 @@ start:
   time: '18:00'
 location: 80 South Main Street at Library Hall Spanish Fork, UT 84660
 posted: '2026-12-03'
-edited: '2026-12-03'
+edited: '2026-12-10'
 url: https://www.utah.gov/pmn/sitemap/notice/1128405.html
-video: null
-attachments: []
+video: https://www.youtube.com/watch?v=rCqCkypCUUA
+attachments:
+  - id: 1531349
+    name: Adopted 11 City Council Minutes 11-17-2026.pdf
+    category: Meeting Minutes
+    added: '2026-12-10'
+    url: https://www.utah.gov/pmn/files/1531349.pdf
+  - id: 1531351
+    name: ORD CERTS Dec 8, 2026.pdf
+    category: Public Information Handout
+    added: '2026-12-10'
+    url: https://www.utah.gov/pmn/files/1531351.pdf
+  - id: 1531353
+    name: PRESENTATION 2026 Fairgrounds Rates Worksession - Google Slides.pdf
+    category: Public Information Handout
+    added: '2026-12-10'
+    url: https://www.utah.gov/pmn/files/1531353.pdf
+  - id: 1531355
+    name: PRESENTATION Community Development.cc.12-8-2026.pdf
+    category: Public Information Handout
+    added: '2026-12-10'
+    url: https://www.utah.gov/pmn/files/1531355.pdf
+  - id: 1531357
+    name: PRESENTATION December 8th Transportation Utility Fee (TUF) Presentation - Google Slides.pdf
+    category: Public Information Handout
+    added: '2026-12-10'
+    url: https://www.utah.gov/pmn/files/1531357.pdf
+  - id: 1531359
+    name: PRESENTATION Larson Park Zone Change and Preliminary Plat.pdf
+    category: Public Information Handout
+    added: '2026-12-10'
+    url: https://www.utah.gov/pmn/files/1531359.pdf
+  - id: 1531361
+    name: PRESENTATION Microsoft Word - SF TUF Study FINAL 10-05-2026.docx.pdf
+    category: Public Information Handout
+    added: '2026-12-10'
+    url: https://www.utah.gov/pmn/files/1531361.pdf
+  - id: 1531363
+    name: PRESENTATION Public Works Building - CC Update 12-8-2026 - Google Slides.pdf
+    category: Public Information Handout
+    added: '2026-12-10'
+    url: https://www.utah.gov/pmn/files/1531363.pdf
+  - id: 1531365
+    name: PRESENTATION SF 101 Waterwise Council Nov 2026.pdf
+    category: Public Information Handout
+    added: '2026-12-10'
+    url: https://www.utah.gov/pmn/files/1531365.pdf
 agenda: >-
   CITY COUNCIL Agenda
 
@@ -141,6 +186,6 @@ agenda: >-
 
 
   14. ADJOURNMENT
-hash: 2fedb0fd66992e66
+hash: c1dc037608586a0c
 firstSeen: '2026-12-04'
-lastChanged: '2026-12-04'
+lastChanged: '2026-12-10'

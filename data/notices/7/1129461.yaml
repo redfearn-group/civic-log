@@ -13,10 +13,15 @@ start:
   time: '10:00'
 location: 80 s Main Street Spanish Fork , UT 84660
 posted: '2026-12-08'
-edited: '2026-12-08'
+edited: '2026-12-10'
 url: https://www.utah.gov/pmn/sitemap/notice/1129461.html
 video: null
 attachments:
+  - id: 1530841
+    name: drc.12-9-2026.mp3
+    category: Audio Recording
+    added: '2026-12-10'
+    url: https://www.utah.gov/pmn/files/1530841.mp3
   - id: 1529217
     name: Development Review Committee - Dec 09 2026 - Agenda.pdf
     category: Public Information Handout
@@ -73,6 +78,6 @@ agenda: >-
 
 
   4. ADJOURN
-hash: a432566be2a81304
+hash: dcdee4d372427235
 firstSeen: '2026-12-08'
-lastChanged: '2026-12-08'
+lastChanged: '2026-12-10'
