@@ -1,0 +1,18 @@
+notice: 1129755
+sourceHash: c48da83adae63707
+engine: claude-cloud
+model: claude-sonnet-5-5
+summarized: 2026-12-10
+headline: Utah County Planning Commission cancels its 15 DEC 2026 meeting
+summary: The Utah County Planning Commission meeting set for 15 DEC 2026 has been cancelled. The next regular meeting is 19 JAN 2027. Nothing is scheduled for residents to attend on 15 DEC.
+items: []
+tags: []
+watch: []
+score: 1
+hearing: null
+attend: false
+attendWhy: null
+basis: agenda+attachments
+sources:
+  - { label: PMN notice, url: https://www.utah.gov/pmn/sitemap/notice/1129755.html }
+  - { label: Agenda 2026 December 15 CANCELED.pdf, url: https://www.utah.gov/pmn/files/1529987.pdf }
