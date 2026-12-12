@@ -1,0 +1,25 @@
+notice: 1130107
+sourceHash: c4117c5d28cad536
+engine: claude-cloud
+model: claude-sonnet-5-5
+summarized: 2026-12-11
+headline: "Utah County hearing 16 DEC 2026 on amending the 2026 county budgets"
+summary: "The Utah County Commission holds a public hearing on 16 DEC 2026 at 2:00 pm in Room 1400 of the County Administration Building, 100 East Center Street, Provo. It may amend the 2026 general fund and other fund budgets, revise revenue estimates and move unspent money between departments. Residents can comment at the hearing."
+items:
+  - title: 2026 county budget amendments
+    what: Hearing on amending the 2026 general fund and other fund budgets, revising revenue estimates and department appropriations, and transferring unspent balances within a fund.
+    tags: [taxes]
+    watch: []
+    hearing: true
+    applicant: false
+    result: null
+tags: [taxes]
+watch: []
+score: 4
+hearing: { date: 2026-12-16, time: "14:00" }
+attend: true
+attendWhy: "Public hearing on amending the 2026 Utah County budgets."
+basis: agenda+attachments (scan read as images)
+sources:
+  - { label: PMN notice, url: https://www.utah.gov/pmn/sitemap/notice/1130107.html }
+  - { label: Notice-2026-922.pdf, url: https://www.utah.gov/pmn/files/1530783.pdf }

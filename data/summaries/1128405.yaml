@@ -1,10 +1,10 @@
 notice: 1128405
-sourceHash: 2fedb0fd66992e66
+sourceHash: c1dc037608586a0c
 engine: claude-cloud
 model: claude-sonnet-5-5
-summarized: 2026-12-04
-headline: "Spanish Fork Council 08 DEC 2026: five hearings, incl. Title 15 change and Larson Park"
-summary: The Spanish Fork City Council meets on 08 DEC 2026 at 6:00 p.m. in Library Hall, after a 4:30 p.m. work session. Five public hearings cover a new transportation utility fee with a Title 13 change, three zoning map changes (one with Larson Park's preliminary plat) and a Title 15 amendment. Residents can speak at the hearings.
+summarized: 2026-12-11
+headline: "Spanish Fork Council 08 DEC 2026: new road fee, Larson Park and Title 15 hearings"
+summary: The Spanish Fork City Council met on 08 DEC 2026 after a 4:30 p.m. work session. Five public hearings were on the agenda, including a proposed transportation utility fee starting at $1.95 a month for homes in 2027, the Larson Park rezone and preliminary plat, and a Title 15 amendment. The meeting has passed and no outcomes are recorded yet; minutes of the 17 NOV 2026 meeting, attached here, show the South Valley Village applications were continued.
 items:
   - title: Greater Skypark PID preliminary report
     what: Work session preliminary report on a proposed Greater Skypark public infrastructure district.
@@ -14,14 +14,14 @@ items:
     applicant: false
     result: null
   - title: Fairgrounds policies and fees
-    what: Work session on policies and fees for the fairgrounds.
+    what: Work session on proposed 2027 fairgrounds rates, such as Arena 2 rising from $500 to $750 a weekday, and a policy favoring multi-day rentals.
     tags: [home, taxes]
     watch: []
     hearing: false
     applicant: false
     result: null
   - title: Transportation utility fee and Title 13
-    what: Public hearing on an ordinance creating a transportation utility fee and amending Title 13.
+    what: "Public hearing on a new monthly road fee. Homes would pay $1.95 in 2027, $3.08 in 2028 and $4.87 from 2029, with offsetting cuts to water, pressurized irrigation and power rates."
     tags: [taxes, roads, home]
     watch: []
     hearing: true
@@ -35,11 +35,11 @@ items:
     applicant: false
     result: null
   - title: Larson Park rezone and preliminary plat
-    what: Public hearing on a zoning map change and preliminary plat approval for Larson Park.
+    what: Public hearing on a zone change and preliminary plat. The applicant proposes 223 homes on 55 acres plus a 3-acre corner commercial site.
     tags: [land-use]
     watch: [developments]
     hearing: true
-    applicant: false
+    applicant: true
     result: null
   - title: Jex zone change
     what: Public hearing on an ordinance for the Jex zone change.
@@ -69,26 +69,32 @@ items:
     hearing: false
     applicant: false
     result: null
-  - title: Thurber School preservation resolution
-    what: Resolution supporting preservation of the Thurber School.
-    tags: [home]
+  - title: "Minutes, 17 NOV 2026: South Valley Village"
+    what: Annexation, zone change and two plats for about 900 homes near the Dry Creek interchange were continued, with a work session planned on the area's land use.
+    tags: [land-use]
     watch: []
-    hearing: false
+    hearing: true
     applicant: false
-    result: null
-  - title: Audited financial statements
-    what: Presentation of the city's audited financial statements.
+    result: "Continued 4-0 (Marshall absent)"
+    resultFrom: minutes
+  - title: "Minutes, 17 NOV 2026: Public Works Building contract"
+    what: Council approved the AIA contract terms with Big-D Construction and the Water Department metal building, about $700,000 to $750,000 budgeted.
     tags: [taxes]
     watch: []
     hearing: false
     applicant: false
-    result: null
+    result: "Approved 4-0 (Marshall absent)"
+    resultFrom: minutes
 tags: [taxes, land-use, roads, home]
 watch: [developments, title-15]
 score: 5
 hearing: { date: 2026-12-08, time: "18:00" }
-attend: true
-attendWhy: Public hearings on a Title 15 amendment (Hollow Acres) and the Larson Park rezone and plat, plus a new transportation utility fee.
-basis: agenda text only
+attend: false
+attendWhy: null
+basis: agenda+attachments
 sources:
   - { label: PMN notice, url: https://www.utah.gov/pmn/sitemap/notice/1128405.html }
+  - { label: Adopted 11 City Council Minutes 11-17-2026.pdf, url: https://www.utah.gov/pmn/files/1531349.pdf }
+  - { label: PRESENTATION 2026 Fairgrounds Rates Worksession, url: https://www.utah.gov/pmn/files/1531353.pdf }
+  - { label: PRESENTATION December 8th Transportation Utility Fee (TUF) Presentation, url: https://www.utah.gov/pmn/files/1531357.pdf }
+  - { label: PRESENTATION Larson Park Zone Change and Preliminary Plat.pdf, url: https://www.utah.gov/pmn/files/1531359.pdf }
