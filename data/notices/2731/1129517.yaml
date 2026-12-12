@@ -12,10 +12,15 @@ start:
   time: '14:00'
 location: 100 East Center Street Room 1400 Provo, UT 84606
 posted: '2026-12-08'
-edited: '2026-12-08'
+edited: '2026-12-11'
 url: https://www.utah.gov/pmn/sitemap/notice/1129517.html
 video: null
 attachments:
+  - id: 1532313
+    name: 12.09.2026.mp3
+    category: Audio Recording
+    added: '2026-12-11'
+    url: https://www.utah.gov/pmn/files/1532313.mp3
   - id: 1529333
     name: 12.09.2026 Commission Meeting Agenda.pdf
     category: Public Information Handout
@@ -287,6 +292,6 @@ agenda: >-
   aids and services) during this meeting should notify the Utah County Clerk's Office at
   801-851-8113. Handicap parking is available as well as a level entrance to the building.
   Interpretation services are available with prior notice for the hearing disabled.
-hash: 62644550d381e0d9
+hash: aa7d3505a0f35592
 firstSeen: '2026-12-08'
-lastChanged: '2026-12-08'
+lastChanged: '2026-12-11'

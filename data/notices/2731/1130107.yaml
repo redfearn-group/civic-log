@@ -1,7 +1,7 @@
 id: 1130107
 body: 2731
 bodyLabel: Utah County Commission
-title: Notice of Public Hearing
+title: Notice of Public Hearing - December 16, 2026
 kind: hearing
 types:
   - Notice
@@ -12,7 +12,7 @@ start:
   time: '14:00'
 location: 100 East Center Street Room 1400 Provo, UT 84606
 posted: '2026-12-10'
-edited: '2026-12-10'
+edited: '2026-12-11'
 url: https://www.utah.gov/pmn/sitemap/notice/1130107.html
 video: null
 attachments:
@@ -40,6 +40,6 @@ agenda: >-
   appropriations of county departments, and/or may transfer unencumbered or unexpended
 
   appropriation balances from one department in a fund to another department in the same fund.
-hash: c4117c5d28cad536
+hash: 0a9977e274fc7633
 firstSeen: '2026-12-10'
-lastChanged: '2026-12-10'
+lastChanged: '2026-12-11'
