@@ -1,10 +1,10 @@
 notice: 1129517
-sourceHash: 62644550d381e0d9
+sourceHash: aa7d3505a0f35592
 engine: claude-cloud
 model: claude-sonnet-5-5
-summarized: 2026-12-08
+summarized: 2026-12-12
 headline: "Utah County to adopt data center ordinance with overlay zone and a 6% energy excise tax"
-summary: "On 09 DEC 2026 at 2:00 pm the Utah County Commission is set to adopt an ordinance on data centers, including definitions and a Data Center Overlay Zone, and a new county energy excise tax of 6% of the delivered value of energy. It also takes up adopting CIS security controls for county information systems, the county Transportation Master Plan, and a budget-amendment hearing date proposed for 16 DEC 2026. Residents can comment in person in Room 1400 in Provo (2 minutes each) or watch on YouTube."
+summary: "On 09 DEC 2026 at 2:00 pm the Utah County Commission had on its agenda adoption of an ordinance on data centers, including definitions and a Data Center Overlay Zone, and a new county energy excise tax of 6% of the delivered value of energy. It also takes up adopting CIS security controls for county information systems, the county Transportation Master Plan, and a budget-amendment hearing date proposed for 16 DEC 2026. No votes are recorded yet; an audio recording of the meeting is attached to the notice."
 items:
   - title: "Data center ordinance and overlay zone"
     what: "Adopt an ordinance amending Land Use Ordinance chapters 2, 8, 10 and 12 and County Code chapter 7 on data centers, with definitions and a Data Center Overlay Zone."
@@ -80,8 +80,8 @@ tags: [land-use, technology, taxes, roads, home]
 watch: [data-centers, county-data-center-ordinance, city-technology]
 score: 5
 hearing: null
-attend: true
-attendWhy: "Commission votes to adopt the county data center ordinance with overlay zone, plus a new 6% energy excise tax."
+attend: false
+attendWhy: null
 basis: agenda+attachments
 sources:
   - { label: PMN notice, url: "https://www.utah.gov/pmn/sitemap/notice/1129517.html" }
